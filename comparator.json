@@ -1,0 +1,19 @@
+{
+  "challenge_module": "ThetaConcavityChallenge",
+  "solution_module": "ThetaConcavityRegistration",
+  "theorem_names": [
+    "ThetaConcavityRegistration.kernel_positive",
+    "ThetaConcavityRegistration.turan_positive",
+    "ThetaConcavityRegistration.determinant_negative",
+    "ThetaConcavityRegistration.strict_log_turan_concavity",
+    "ThetaConcavityRegistration.moment_integrable",
+    "ThetaConcavityRegistration.double_turan",
+    "ThetaConcavityRegistration.rank_five_interval",
+    "ThetaConcavityRegistration.rank_five_local_negative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

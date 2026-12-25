@@ -1,0 +1,8 @@
+'ThetaConcavityRegistration.kernel_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaConcavityRegistration.turan_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaConcavityRegistration.determinant_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaConcavityRegistration.strict_log_turan_concavity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaConcavityRegistration.moment_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaConcavityRegistration.double_turan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaConcavityRegistration.rank_five_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaConcavityRegistration.rank_five_local_negative' depends on axioms: [propext, Classical.choice, Quot.sound]

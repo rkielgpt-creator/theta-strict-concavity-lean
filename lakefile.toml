@@ -1,0 +1,163 @@
+name = "ThetaConcavityPalomar"
+version = "1.0.0"
+defaultTargets = ["ThetaConcavityRegistration"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "69552756cd8a2d2d48763cf7279fd814d6a1224d"
+[[lean_lib]]
+name = "ConcavitySolution"
+[[lean_lib]]
+name = "ThetaAnalysis"
+[[lean_lib]]
+name = "ConcavityAnalysis"
+[[lean_lib]]
+name = "IntervalCertificate"
+[[lean_lib]]
+name = "RayCertificate"
+[[lean_lib]]
+name = "RayApplication"
+[[lean_lib]]
+name = "BernsteinCertificate"
+[[lean_lib]]
+name = "CompactData"
+[[lean_lib]]
+name = "ExponentialCertificate"
+[[lean_lib]]
+name = "ComplexTheta"
+[[lean_lib]]
+name = "TaylorCertificate"
+[[lean_lib]]
+name = "ThetaCoefficient"
+[[lean_lib]]
+name = "CompactProof"
+[[lean_lib]]
+name = "TransitionCertificate"
+[[lean_lib]]
+name = "CoefficientTable"
+[[lean_lib]]
+name = "TransitionRow0"
+[[lean_lib]]
+name = "CenterEval"
+
+[[lean_lib]]
+name = "TransitionRow1"
+
+[[lean_lib]]
+name = "TransitionRow2"
+
+[[lean_lib]]
+name = "TransitionRow3"
+
+[[lean_lib]]
+name = "TransitionRow4"
+
+[[lean_lib]]
+name = "TransitionRow5"
+
+[[lean_lib]]
+name = "TransitionRow6"
+
+[[lean_lib]]
+name = "TransitionRow7"
+[[lean_lib]]
+name = "TransitionFinalize"
+
+[[lean_lib]]
+name = "TransitionSlice0"
+
+[[lean_lib]]
+name = "TransitionSlice1"
+
+[[lean_lib]]
+name = "TransitionSlice2"
+
+[[lean_lib]]
+name = "TransitionSlice3"
+
+[[lean_lib]]
+name = "TransitionSlice4"
+
+[[lean_lib]]
+name = "TransitionSlice5"
+
+[[lean_lib]]
+name = "TransitionSlice6"
+
+[[lean_lib]]
+name = "TransitionSlice7"
+
+[[lean_lib]]
+name = "TransitionProof"
+
+[[lean_lib]]
+name = "GlobalProof"
+
+[[lean_lib]]
+name = "TuranAnalysis"
+
+[[lean_lib]]
+name = "TuranCompact"
+
+[[lean_lib]]
+name = "TuranRay"
+
+[[lean_lib]]
+name = "TuranTransitionBase"
+
+[[lean_lib]]
+name = "TuranTransitionRow0"
+
+[[lean_lib]]
+name = "TuranTransitionRow1"
+
+[[lean_lib]]
+name = "TuranTransitionRow2"
+
+[[lean_lib]]
+name = "TuranTransitionRow3"
+
+[[lean_lib]]
+name = "TuranTransitionRow4"
+
+[[lean_lib]]
+name = "TuranTransitionRow5"
+
+[[lean_lib]]
+name = "TuranTransitionRow6"
+
+[[lean_lib]]
+name = "TuranTransitionRow7"
+
+[[lean_lib]]
+name = "TuranGlobal"
+
+[[lean_lib]]
+name = "ThetaConcavityChallenge"
+
+[[lean_lib]]
+name = "ThetaConcavityRegistration"
+
+[[lean_lib]]
+name = "RankFiveBoundary"
+
+[[lean_lib]]
+name = "MomentKernelAlgebra"
+
+[[lean_lib]]
+name = "MomentNormalization"
+
+[[lean_lib]]
+name = "MomentCurve"
+
+[[lean_lib]]
+name = "MomentAndreief"
+
+[[lean_lib]]
+name = "MomentSign"
+
+[[lean_lib]]
+name = "MomentDecay"
+
+[[lean_lib]]
+name = "MomentIntegrate"

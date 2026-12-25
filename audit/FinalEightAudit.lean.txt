@@ -1,0 +1,10 @@
+import ThetaConcavityRegistration
+open ThetaConcavityRegistration
+#print axioms kernel_positive
+#print axioms turan_positive
+#print axioms determinant_negative
+#print axioms strict_log_turan_concavity
+#print axioms moment_integrable
+#print axioms double_turan
+#print axioms rank_five_interval
+#print axioms rank_five_local_negative
