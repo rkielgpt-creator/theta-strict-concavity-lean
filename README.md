@@ -35,6 +35,6 @@ The canonical Challenge deliberately contains ten proof holes solely for stateme
 
 ## Scope, provenance and license
 
-The formalization addresses Theorem 1.1 and Corollaries 1.3 and 8.1 of the published paper. The moment consequence follows directly from the proved ordered kernel determinant, exact integration by parts and Andréief integral identity. The separate companion ninth-derivative paper is not included. Neither the theorem nor this formalization resolves the Riemann hypothesis. See `SOURCE-PROVENANCE.md` for the exact original records and `formalization.yaml` for references and AI-assistance disclosure.
+The formalization addresses Theorem 1.1 and Corollaries 1.3 and 8.1 of the published paper. The moment consequence follows directly from the proved ordered kernel determinant, exact integration by parts and Andréief integral identity. The separate companion ninth-derivative paper is not included. See `SOURCE-PROVENANCE.md` for the exact original records and `formalization.yaml` for references and AI-assistance disclosure.
 
 Licensed under CC BY 4.0.

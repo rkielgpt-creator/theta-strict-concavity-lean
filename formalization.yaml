@@ -20,8 +20,7 @@ project:
     The proof follows the three analytic regimes of the
     paper. It includes the actual theta series and its differentiated series,
     the algebraic identities, the exact rational and exponential inequalities,
-    and the analytic remainder estimates. It does not establish or refute the
-    Riemann hypothesis.
+    and the analytic remainder estimates.
   authors: ["Ryan Kielhorn"]
   responsible_maintainers: ["Ryan Kielhorn"]
   license: CC-BY-4.0
