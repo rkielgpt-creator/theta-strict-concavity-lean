@@ -1,0 +1,24 @@
+ExactRegistrationTypeComparator.lean:42:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:45:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:48:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:52:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:73:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:77:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:81:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:85:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:99:8: warning: declaration uses `sorry`
+ExactRegistrationTypeComparator.lean:103:8: warning: declaration uses `sorry`
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.kernel_positive
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.turan_positive
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.determinant_negative
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.strict_log_turan_concavity
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.moment_integrable
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.double_turan
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.rank_five_interval
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.rank_five_local_negative
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.determinant_negative_extended
+DEFINITIONAL TYPE MATCH: ThetaConcavityRegistration.turan_positive_extended
+
+real	0m39.771s
+user	0m8.052s
+sys	0m10.829s

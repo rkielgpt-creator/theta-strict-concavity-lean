@@ -7,8 +7,10 @@ project:
     Csordas's Open Problem 4.14. For the stated Jacobi theta kernel Φ, define
     S(t)=Φ(√t) and F(t)=(S'(t))²−S(t)S''(t). The principal statement is
     (log F)''(t)<0 for every t>0. The formalization also compares the positivity
-    of S and F and the strict negativity of the associated third Hankel
-    determinant for every real t>0. For every natural k it establishes integrability
+    of S for every real t≥0, positivity of F and strict negativity of the
+    associated third Hankel determinant for every real t>0, and the
+    analogous two inequalities for the analytic continuation of S and its
+    derivatives on every real t≥0 (including equation (5) at zero). For every natural k it establishes integrability
     of u↦u^(2k)Φ(u) on (0,∞). For b(k) equal to that integral,
     γ(k)=k!b(k)/(2k)!, and T(k)=γ(k)^2−γ(k−1)γ(k+1), it establishes
     T(k)^2−T(k−1)T(k+1)≥0 for each natural k≥2.
@@ -65,7 +67,7 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
-  scope: "Theorem 1.1 and both mathematical corollaries, including actual moment integrability, double Turán inequalities and the rank-five derivative Hankel counterexample."
+  scope: "Theorem 1.1 and both mathematical corollaries, including the complete nonnegative-domain determinant and Turán positivity statements, actual moment integrability, double Turán inequalities and the rank-five derivative Hankel counterexample."
   main_results:
     - declaration: "ThetaConcavityRegistration.strict_log_turan_concavity"
       file: "ThetaConcavityRegistration.lean"
@@ -91,6 +93,12 @@ status:
     - declaration: "ThetaConcavityRegistration.rank_five_local_negative"
       file: "ThetaConcavityRegistration.lean"
       comparator_config: "comparator.json"
+    - declaration: "ThetaConcavityRegistration.determinant_negative_extended"
+      file: "ThetaConcavityRegistration.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavityRegistration.turan_positive_extended"
+      file: "ThetaConcavityRegistration.lean"
+      comparator_config: "comparator.json"
 fidelity:
   divergences: "The exact kernel and statements are retained. The compact proof uses a complex disk majorant, directly computed rational coefficient enclosures, and an analytic extension at zero; the transition proof uses rational sheared intervals. Positivity of the Turán function is additionally proved instead of imported as a hypothesis. The moment result is proved directly using the three-factor Andréief identity, ordered moment-curve determinant and justified integration by parts. The analytically extended rank-five determinant is enclosed by exact rational interval arithmetic. The separate ninth derivative paper is not part of this formalization."
 automation:
@@ -101,4 +109,4 @@ automation:
       tool_setup: "ChatGPT Dot (underlying model not exposed) prepared the new Lean formalization from the published source, with exact rational certificates and analytic estimates. Ryan Kielhorn accepts responsibility for the submitted mathematical result."
 review:
   status: agent-reviewed
-  notes: "All eight exact statements compile and have standard foundational axioms only; the independent Challenge comparison and direct official bundled kernel replays passed locally. The combined local Comparator could not launch its sandbox due to the environment restriction. No human referee decision or official registry verification is claimed."
+  notes: "The original eight exact statements passed local statement comparison and direct independent kernel replays; the initial eight-target submission also passed Palomar mechanical verification. The revised ten-target Solution and standalone Challenge separately compiled, all ten Solution declarations used only the standard axioms, and an independent local Lean definitional-type comparison passed each signature. The full official Palomar workflow and editorial review remain separate. No editorial or human referee decision is claimed for the revision."

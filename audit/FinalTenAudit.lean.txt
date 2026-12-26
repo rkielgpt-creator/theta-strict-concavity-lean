@@ -1,0 +1,11 @@
+import ThetaConcavityRegistration
+#print axioms ThetaConcavityRegistration.kernel_positive
+#print axioms ThetaConcavityRegistration.turan_positive
+#print axioms ThetaConcavityRegistration.determinant_negative
+#print axioms ThetaConcavityRegistration.strict_log_turan_concavity
+#print axioms ThetaConcavityRegistration.moment_integrable
+#print axioms ThetaConcavityRegistration.double_turan
+#print axioms ThetaConcavityRegistration.rank_five_interval
+#print axioms ThetaConcavityRegistration.rank_five_local_negative
+#print axioms ThetaConcavityRegistration.determinant_negative_extended
+#print axioms ThetaConcavityRegistration.turan_positive_extended

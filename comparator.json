@@ -9,7 +9,9 @@
     "ThetaConcavityRegistration.moment_integrable",
     "ThetaConcavityRegistration.double_turan",
     "ThetaConcavityRegistration.rank_five_interval",
-    "ThetaConcavityRegistration.rank_five_local_negative"
+    "ThetaConcavityRegistration.rank_five_local_negative",
+    "ThetaConcavityRegistration.determinant_negative_extended",
+    "ThetaConcavityRegistration.turan_positive_extended"
   ],
   "permitted_axioms": [
     "propext",

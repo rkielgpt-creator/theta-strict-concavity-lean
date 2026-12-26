@@ -9,11 +9,11 @@ This is the Challenge module, not the proof. Palomar explicitly permits
 deliberate `sorry` holes in a Challenge:
 https://palomar-registry.org/how-to-submit
 
-All eight statements have proved counterparts of the same name and type
-in ThetaConcavityRegistration.lean. The Solution and its imports are
-sorry-free. The exact comparison passed locally, and the three stock
-kernels accepted its proof export; see audit/FinalEightAudit.log.txt
-and VERIFICATION.md. Nothing here is an assumed theorem in the proof.
+All ten statements have Solution counterparts in ThetaConcavityRegistration.lean.
+The Solution and its imports do not depend on this Challenge. The two added
+comparisons express determinant negativity and Turán positivity at the analytic
+endpoint. The earlier eight-target audit is preserved in VERIFICATION.md.
+Nothing here is an assumed theorem in the proof.
 -/
 
 @[expose] public section
@@ -38,7 +38,7 @@ def D3 (t : ℝ) : ℝ :=
          iteratedDeriv 1 S t,iteratedDeriv 2 S t,iteratedDeriv 3 S t;
          iteratedDeriv 2 S t,iteratedDeriv 3 S t,iteratedDeriv 4 S t] : Matrix (Fin 3) (Fin 3) ℝ).det
 
-theorem kernel_positive (t : ℝ) (ht : 0<t) : 0<S t := by
+theorem kernel_positive (t : ℝ) (_ht : 0≤t) : 0<S t := by
   sorry
 
 theorem turan_positive (t : ℝ) (ht : 0<t) : 0<F t := by
@@ -84,6 +84,24 @@ theorem rank_five_interval :
 theorem rank_five_local_negative : ∃ η : ℝ, 0<η ∧
     ∀ t : ℝ, 0≤t → t<η → D5 t<0 := by
   sorry
+
+/-- The actual analytic continuation needed for the derivative determinant at zero. -/
+def D3extend (t : ℝ) : ℝ :=
+    (!![Sextend t,iteratedDeriv 1 Sextend t,iteratedDeriv 2 Sextend t;
+         iteratedDeriv 1 Sextend t,iteratedDeriv 2 Sextend t,iteratedDeriv 3 Sextend t;
+         iteratedDeriv 2 Sextend t,iteratedDeriv 3 Sextend t,iteratedDeriv 4 Sextend t] : Matrix (Fin 3) (Fin 3) ℝ).det
+
+def Fextend (t : ℝ) : ℝ :=
+    (iteratedDeriv 1 Sextend t)^2-Sextend t*iteratedDeriv 2 Sextend t
+
+/-- Equation (5) including its analytic endpoint t=0. -/
+theorem determinant_negative_extended (t : ℝ) (ht : 0≤t) : D3extend t<0 := by
+  sorry
+
+/-- Positivity for the same analytic extension, including its endpoint. -/
+theorem turan_positive_extended (t : ℝ) (ht : 0≤t) : 0<Fextend t := by
+  sorry
+
 
 end
 end ThetaConcavityRegistration

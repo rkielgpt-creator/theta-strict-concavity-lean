@@ -24,7 +24,7 @@ def D3 (t : ℝ) : ℝ :=
          iteratedDeriv 1 S t,iteratedDeriv 2 S t,iteratedDeriv 3 S t;
          iteratedDeriv 2 S t,iteratedDeriv 3 S t,iteratedDeriv 4 S t] : Matrix (Fin 3) (Fin 3) ℝ).det
 
-theorem kernel_positive (t : ℝ) (ht : 0<t) : 0<S t := by
+theorem kernel_positive (t : ℝ) (_ht : 0≤t) : 0<S t := by
   exact ThetaConcavity.S_pos t
 
 theorem turan_positive (t : ℝ) (ht : 0<t) : 0<F t := by
@@ -97,6 +97,28 @@ theorem rank_five_local_negative : ∃ η : ℝ, 0<η ∧
   unfold D5
   rw [Sextend_eq]
   exact ThetaConcavity.rankFive_local_negative
+
+/-- The actual analytic continuation needed for the derivative determinant at zero. -/
+def D3extend (t : ℝ) : ℝ :=
+    (!![Sextend t,iteratedDeriv 1 Sextend t,iteratedDeriv 2 Sextend t;
+         iteratedDeriv 1 Sextend t,iteratedDeriv 2 Sextend t,iteratedDeriv 3 Sextend t;
+         iteratedDeriv 2 Sextend t,iteratedDeriv 3 Sextend t,iteratedDeriv 4 Sextend t] : Matrix (Fin 3) (Fin 3) ℝ).det
+
+def Fextend (t : ℝ) : ℝ :=
+    (iteratedDeriv 1 Sextend t)^2-Sextend t*iteratedDeriv 2 Sextend t
+
+/-- Equation (5) including its analytic endpoint t=0. -/
+theorem determinant_negative_extended (t : ℝ) (ht : 0≤t) : D3extend t<0 := by
+  unfold D3extend
+  rw [Sextend_eq]
+  exact ThetaConcavity.theta_global_D3_negative ht
+
+/-- Positivity for the same analytic extension, including its endpoint. -/
+theorem turan_positive_extended (t : ℝ) (ht : 0≤t) : 0<Fextend t := by
+  unfold Fextend
+  rw [Sextend_eq]
+  exact ThetaConcavity.theta_turan_global_positive ht
+
 
 end
 end ThetaConcavityRegistration

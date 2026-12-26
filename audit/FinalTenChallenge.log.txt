@@ -1,0 +1,14 @@
+ThetaConcavityChallenge.lean:41:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:44:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:47:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:51:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:72:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:76:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:80:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:84:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:98:8: warning: declaration uses `sorry`
+ThetaConcavityChallenge.lean:102:8: warning: declaration uses `sorry`
+
+real	0m51.285s
+user	0m8.440s
+sys	0m14.555s
